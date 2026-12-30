@@ -49,9 +49,9 @@ cd time-series-OULAD
 python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
-jupyter notebook notebooks/Harware_and_Software_Mod_B_Final_Project.ipynb
+jupyter notebook notebooks/oulad_time_series_analysis.ipynb
 # Streamlit app
-streamlit run src/Hardware_and_sofware_Mod_B_Final_Project_Sreamlit_version.py
+streamlit run src/oulad_dashboard.py
 ```
 
 The notebook reads the OULAD CSV files (`studentVle.csv`, `studentInfo.csv`, `courses.csv` and the others) from a folder on my own machine (`D:\study\...\archive\`). To re-run it, put the files in `data/` and change those paths to `data/`. Its cells were run out of order during the project, so the saved run numbers are not in sequence.
@@ -60,8 +60,8 @@ The notebook reads the OULAD CSV files (`studentVle.csv`, `studentInfo.csv`, `co
 
 ```
 ├── data/        # download from Kaggle
-├── notebooks/Harware_and_Software_Mod_B_Final_Project.ipynb
-├── src/Hardware_and_sofware_Mod_B_Final_Project_Sreamlit_version.py
+├── notebooks/oulad_time_series_analysis.ipynb
+├── src/oulad_dashboard.py
 ├── models/tuner0.json
 └── requirements.txt
 ```
